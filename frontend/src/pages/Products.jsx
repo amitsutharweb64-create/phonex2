@@ -1,10 +1,14 @@
 import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import { FiFilter, FiSearch } from "react-icons/fi";
-import PageHeader from "../components/PageHeader.jsx";
+import {
+  ArrowRight,
+  Search,
+  SlidersHorizontal,
+  X,
+} from "lucide-react";
 import Pagination from "../components/Pagination.jsx";
 import { ProductGrid } from "../components/ProductCard.jsx";
-import { EmptyState, ErrorState, Loading } from "../components/States.jsx";
+import { EmptyState, ErrorState } from "../components/States.jsx";
 import { useCompany } from "../context/CompanyContext.jsx";
 import { useFetch } from "../lib/useFetch.js";
 
@@ -18,13 +22,22 @@ const FILTER_KEYS = [
   "colour",
 ];
 
+const FILTER_LABELS = {
+  sets: "Sets",
+  material: "Material",
+  category: "Category",
+  capacity: "Capacity",
+  packSize: "Pack",
+  capType: "Cap",
+  colour: "Colour",
+};
+
 function SearchBox({ value, onSearch }) {
   const [text, setText] = useState(value);
   const latest = useRef(onSearch);
   latest.current = onSearch;
   useEffect(() => setText(value), [value]);
 
-  // Searches shortly after typing stops
   useEffect(() => {
     if (text.trim() === value) return undefined;
     const timer = setTimeout(() => latest.current(text.trim()), 350);
@@ -34,21 +47,18 @@ function SearchBox({ value, onSearch }) {
   return (
     <form
       role="search"
-      className="relative flex-1"
+      className="productsSearch"
       onSubmit={(event) => {
         event.preventDefault();
         onSearch(text.trim());
       }}
     >
-      <FiSearch
-        aria-hidden="true"
-        className="absolute top-3.5 left-3.5 text-muted"
-      />
+      <Search aria-hidden="true" />
       <input
         type="search"
         aria-label="Search products"
-        placeholder="Search by name, code, cap or colour"
-        className="field pl-10"
+        placeholder="Search name, code, cap or colour"
+        className="field"
         value={text}
         onChange={(event) => setText(event.target.value)}
       />
@@ -58,17 +68,17 @@ function SearchBox({ value, onSearch }) {
 
 function FilterSelect({ id, label, value, options, onChange }) {
   return (
-    <div>
-      <label htmlFor={`filter-${id}`} className="label">
+    <div className="productsFilterField">
+      <label htmlFor={"filter-" + id} className="label">
         {label}
       </label>
       <select
-        id={`filter-${id}`}
+        id={"filter-" + id}
         className="field"
         value={value}
         onChange={(event) => onChange(id, event.target.value)}
       >
-        <option value="">All</option>
+        <option value="">All {label.toLowerCase()}</option>
         {options.map((option) => (
           <option key={option.value} value={option.value}>
             {option.label}
@@ -87,7 +97,7 @@ export default function Products() {
   const [showFilters, setShowFilters] = useState(false);
   const { data: options } = useFetch("/products/filters");
   const { data: categories } = useFetch("/categories");
-  const { data, error, loading, reload } = useFetch(`/products?${params}`);
+  const { data, error, loading, reload } = useFetch("/products?" + params);
 
   const get = (key) => params.get(key) || "";
   const setParam = (key, value) => {
@@ -99,195 +109,282 @@ export default function Products() {
     if (key === "page") window.scrollTo(0, 0);
   };
 
+  const clearFilters = () =>
+    setParams(get("search") ? { search: get("search") } : {});
   const activeCount = FILTER_KEYS.filter(get).length;
   const category = categories?.find((item) => item.slug === get("category"));
+  const title = category?.name || "Products";
+  const activeFilters = [
+    ...FILTER_KEYS.filter(get).map((key) => ({
+      key,
+      label:
+        key === "sets"
+          ? "Product sets"
+          : FILTER_LABELS[key] + ": " + get(key),
+    })),
+    ...(get("search")
+      ? [{ key: "search", label: "Search: " + get("search") }]
+      : []),
+  ];
+
+  const chooseCollection = (value) => {
+    setShowFilters(false);
+    setParams(value === "sets" ? { sets: true } : value ? { category: value } : {});
+  };
 
   return (
     <>
-      <title>{`${category?.name || "Products"} | ${company.companyName}`}</title>
-      <PageHeader title={category?.name || "Products"}>
-        {category?.description ||
-          "Add what you need to the cart, then send one enquiry for the full list."}
-      </PageHeader>
-      <div className="wrap flex gap-2 flex-wrap mt-6">
-        {[
-          ["All products", ""],
-          ...(categories || []).map((c) => [c.name, c.slug]),
-          ["Sets", "sets"],
-        ].map(([label, k]) => (
-          <button
-            key={label}
-            className={
-              "btn " +
-              ((get("sets") ? "sets" : get("category")) === k
-                ? "btn-primary"
-                : "btn-outline")
-            }
-            onClick={() =>
-              setParams(
-                k === "sets" ? { sets: true } : k ? { category: k } : {},
-              )
-            }
-          >
-            {label}
-          </button>
-        ))}
-      </div>
+      <title>{title + " | " + company.companyName}</title>
 
-      <div className="wrap grid items-start gap-8 py-8 lg:grid-cols-[15rem_1fr] lg:py-12">
-        <aside className="lg:sticky lg:top-28">
-          <button
-            type="button"
-            className="btn btn-outline w-full lg:hidden"
-            aria-expanded={showFilters}
-            aria-controls="filters"
-            onClick={() => setShowFilters(!showFilters)}
-          >
-            <FiFilter aria-hidden="true" />
-            Filters{activeCount > 0 && ` (${activeCount})`}
-          </button>
-          <div
-            id="filters"
-            className={`gap-4 pt-5 sm:max-lg:grid-cols-2 lg:grid lg:pt-0 ${showFilters ? "grid" : "hidden"}`}
-          >
-            <FilterSelect
-              id="category"
-              label="Category"
-              value={get("category")}
-              onChange={setParam}
-              options={(categories || []).map((item) => ({
-                value: item.slug,
-                label: `${item.name} (${item.count})`,
-              }))}
-            />
-            <FilterSelect
-              id="material"
-              label="Material"
-              value={get("material")}
-              onChange={setParam}
-              options={plain(options?.materials)}
-            />
-            <FilterSelect
-              id="capacity"
-              label="Capacity"
-              value={get("capacity")}
-              onChange={setParam}
-              options={plain(options?.capacities)}
-            />
-            <FilterSelect
-              id="packSize"
-              label="Pack"
-              value={get("packSize")}
-              onChange={setParam}
-              options={(options?.packSizes || []).map((size) => ({
-                value: size,
-                label: `Set of ${size}`,
-              }))}
-            />
-            <FilterSelect
-              id="capType"
-              label="Cap"
-              value={get("capType")}
-              onChange={setParam}
-              options={plain(options?.capTypes)}
-            />
-            <FilterSelect
-              id="colour"
-              label="Colour"
-              value={get("colour")}
-              onChange={setParam}
-              options={plain(options?.colours)}
-            />
-            {activeCount > 0 && (
-              <button
-                type="button"
-                className="btn btn-outline self-end"
-                onClick={() =>
-                  setParams(get("search") ? { search: get("search") } : {})
-                }
-              >
-                Clear filters
-              </button>
-            )}
+      <section className="productsSimpleHeader" aria-labelledby="products-page-title">
+        <div className="shell">
+          <p className="productsKicker">
+            <span aria-hidden="true" />
+            Phoenix Mouldings
+          </p>
+          <h1 id="products-page-title">{category?.name || "Our products"}</h1>
+          <p>
+            {category?.description ||
+              "Browse bottles, jars and containers, then filter the range by the details that matter to you."}
+          </p>
+        </div>
+      </section>
+
+      <nav className="productsCollections" aria-label="Product collections">
+        <div className="shell productsCollectionsInner">
+          <span className="productsCollectionLabel">Browse by range</span>
+          <div className="productsCollectionRail">
+            {[
+              ["All products", ""],
+              ...(categories || []).map((item) => [item.name, item.slug, item.count]),
+              ["Product sets", "sets"],
+            ].map(([label, value, count]) => {
+              const active =
+                (get("sets") ? "sets" : get("category")) === value;
+              return (
+                <button
+                  type="button"
+                  key={label}
+                  className={
+                    "productsCollectionChip" + (active ? " is-active" : "")
+                  }
+                  onClick={() => chooseCollection(value)}
+                  aria-pressed={active}
+                >
+                  {label}
+                  {typeof count === "number" && <small>{count}</small>}
+                </button>
+              );
+            })}
           </div>
-        </aside>
+        </div>
+      </nav>
 
-        <section aria-label="Product list">
-          <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <SearchBox
-              value={get("search")}
-              onSearch={(value) => setParam("search", value)}
-            />
-            <select
-              aria-label="Sort products"
-              className="field sm:w-48"
-              value={get("sort") || "catalogue"}
-              onChange={(event) =>
-                setParam(
-                  "sort",
-                  event.target.value === "catalogue" ? "" : event.target.value,
-                )
+      <main className="productsPage" id="catalogue">
+        <div className="shell productsLayout">
+          <aside className="productsFilters">
+            <button
+              type="button"
+              className="productsMobileFilters btn btn-outline"
+              aria-expanded={showFilters}
+              aria-controls="product-filters"
+              onClick={() => setShowFilters(!showFilters)}
+            >
+              <SlidersHorizontal aria-hidden="true" size={18} />
+              Refine products{activeCount > 0 && " (" + activeCount + ")"}
+            </button>
+            <div
+              id="product-filters"
+              className={
+                "productsFilterPanel" + (showFilters ? " is-open" : "")
               }
             >
-              <option value="catalogue">Catalogue order</option>
-              <option value="name">Name, A to Z</option>
-              <option value="newest">Newest first</option>
-            </select>
-          </div>
-
-          {error && <ErrorState error={error} onRetry={reload} />}
-          {!data && loading && (
-            <div
-              role="status"
-              aria-label="Loading products"
-              className="grid grid-cols-2 md:grid-cols-3 gap-4"
-            >
-              {Array.from({ length: 6 }, (_, i) => (
-                <div
-                  key={i}
-                  className="animate-pulse aspect-[4/5] rounded-xl bg-studio"
-                />
-              ))}
-            </div>
-          )}
-          {data && (
-            <div
-              className={loading ? "opacity-60 transition-opacity" : ""}
-              aria-busy={loading}
-            >
-              <p role="status" className="mb-4 text-muted">
-                {data.total} {data.total === 1 ? "product" : "products"}
-              </p>
-              {data.total === 0 ? (
-                <EmptyState title="No products match">
-                  <p className="text-muted">
-                    Try a shorter search or clear the filters.
+              <div className="productsFilterHeading">
+                <div>
+                  <p className="productsKicker">
+                    <span aria-hidden="true" />
+                    Refine your range
                   </p>
+                  <h2>Filter products</h2>
+                </div>
+                {activeCount > 0 && (
                   <button
                     type="button"
-                    className="btn btn-outline"
-                    onClick={() => setParams({})}
+                    className="productsClearButton"
+                    onClick={clearFilters}
                   >
-                    Show all products
+                    Clear all
                   </button>
-                </EmptyState>
-              ) : (
-                <ProductGrid
-                  products={data.products}
-                  className="lg:grid-cols-3 xl:grid-cols-4"
+                )}
+              </div>
+              <div className="productsFilterFields">
+                <FilterSelect
+                  id="category"
+                  label="Category"
+                  value={get("category")}
+                  onChange={setParam}
+                  options={(categories || []).map((item) => ({
+                    value: item.slug,
+                    label: item.name + " (" + item.count + ")",
+                  }))}
                 />
-              )}
-              <Pagination
-                page={data.page}
-                pages={data.pages}
-                onChange={(page) =>
-                  setParam("page", page > 1 ? String(page) : "")
-                }
-              />
+                <FilterSelect
+                  id="material"
+                  label="Material"
+                  value={get("material")}
+                  onChange={setParam}
+                  options={plain(options?.materials)}
+                />
+                <FilterSelect
+                  id="capacity"
+                  label="Capacity"
+                  value={get("capacity")}
+                  onChange={setParam}
+                  options={plain(options?.capacities)}
+                />
+                <FilterSelect
+                  id="packSize"
+                  label="Pack size"
+                  value={get("packSize")}
+                  onChange={setParam}
+                  options={(options?.packSizes || []).map((size) => ({
+                    value: size,
+                    label: "Set of " + size,
+                  }))}
+                />
+                <FilterSelect
+                  id="capType"
+                  label="Cap or lid"
+                  value={get("capType")}
+                  onChange={setParam}
+                  options={plain(options?.capTypes)}
+                />
+                <FilterSelect
+                  id="colour"
+                  label="Colour"
+                  value={get("colour")}
+                  onChange={setParam}
+                  options={plain(options?.colours)}
+                />
+              </div>
             </div>
-          )}
-        </section>
-      </div>
+          </aside>
+
+          <section className="productsResults" aria-labelledby="product-results-title">
+            <div className="productsResultsIntro">
+              <div>
+                <p className="productsKicker">
+                  <span aria-hidden="true" />
+                  {category ? category.name : "All products"}
+                </p>
+                <h2 id="product-results-title">Find the right fit.</h2>
+              </div>
+              {data && (
+                <p className="productsResultCount" role="status">
+                  <strong>{data.total}</strong>{" "}
+                  {data.total === 1 ? "product" : "products"} to explore
+                </p>
+              )}
+            </div>
+
+            <div className="productsToolbar">
+              <SearchBox
+                value={get("search")}
+                onSearch={(value) => setParam("search", value)}
+              />
+              <select
+                aria-label="Sort products"
+                className="field productsSort"
+                value={get("sort") || "catalogue"}
+                onChange={(event) =>
+                  setParam(
+                    "sort",
+                    event.target.value === "catalogue"
+                      ? ""
+                      : event.target.value,
+                  )
+                }
+              >
+                <option value="catalogue">Catalogue order</option>
+                <option value="name">Name, A to Z</option>
+                <option value="newest">Newest first</option>
+              </select>
+            </div>
+
+            {activeFilters.length > 0 && (
+              <div className="productsActiveFilters" aria-label="Active filters">
+                {activeFilters.map((filter) => (
+                  <button
+                    type="button"
+                    key={filter.key}
+                    className="productsActiveFilter"
+                    onClick={() => setParam(filter.key, "")}
+                    aria-label={"Remove " + filter.label}
+                  >
+                    {filter.label}
+                    <X aria-hidden="true" size={14} />
+                  </button>
+                ))}
+                <button
+                  type="button"
+                  className="productsResetInline"
+                  onClick={clearFilters}
+                >
+                  Reset
+                </button>
+              </div>
+            )}
+
+            {error && <ErrorState error={error} onRetry={reload} />}
+            {!data && loading && (
+              <div
+                role="status"
+                aria-label="Loading products"
+                className="productsLoadingGrid"
+              >
+                {Array.from({ length: 8 }, (_, index) => (
+                  <div key={index} className="productsLoadingCard" />
+                ))}
+              </div>
+            )}
+            {data && (
+              <div
+                className={loading ? "productsGridWrap is-loading" : "productsGridWrap"}
+                aria-busy={loading}
+              >
+                {data.total === 0 ? (
+                  <EmptyState title="No products match">
+                    <p className="text-muted">
+                      Try a shorter search or clear the filters to explore the
+                      full Phoenix catalogue.
+                    </p>
+                    <button
+                      type="button"
+                      className="btn btn-outline"
+                      onClick={() => setParams({})}
+                    >
+                      Show all products <ArrowRight aria-hidden="true" />
+                    </button>
+                  </EmptyState>
+                ) : (
+                  <ProductGrid
+                    products={data.products}
+                    variant="catalogue"
+                    className="productsGrid"
+                  />
+                )}
+                <Pagination
+                  page={data.page}
+                  pages={data.pages}
+                  onChange={(page) =>
+                    setParam("page", page > 1 ? String(page) : "")
+                  }
+                />
+              </div>
+            )}
+          </section>
+        </div>
+      </main>
     </>
   );
 }
