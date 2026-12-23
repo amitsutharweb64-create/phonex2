@@ -1,0 +1,1472 @@
+{
+  "settings": {
+    "companyName": "Phoenix Mouldings",
+    "tagline": "Precision moulded. Built for brands.",
+    "about": "Phoenix Mouldings manufactures PET bottles and household plastic products in Katedan, Hyderabad.",
+    "phones": [
+      "+91 77997 76770"
+    ],
+    "whatsapp": "917799776770",
+    "email": "phoenixindiahybd@gmail.com",
+    "address": "#6-6-66, SEIE Katedan, Hyderabad - 77, India",
+    "mapUrl": "https://goo.gl/maps/aYZrianLZ1GcP5ZJ8",
+    "socialUrl": "https://linktr.ee/phoenixindiahybd"
+  },
+  "categories": [
+    {
+      "name": "Bottles",
+      "slug": "bottles",
+      "description": "PET water bottles in 500 ml, 750 ml and 1 litre, packed in sets of 2, 3 and 6.",
+      "order": 1
+    },
+    {
+      "name": "Jars",
+      "slug": "jars",
+      "description": "Food grade storage jars with airtight lids.",
+      "order": 2
+    },
+    {
+      "name": "Containers",
+      "slug": "containers",
+      "description": "Storage containers and liquid dispensers.",
+      "order": 3
+    },
+    {
+      "name": "Household",
+      "slug": "household",
+      "description": "Organisers and bins for home and office.",
+      "order": 4
+    }
+  ],
+  "products": [
+    {
+      "name": "Blaster",
+      "slug": "blaster",
+      "code": "P-01",
+      "category": "bottles",
+      "capacity": "500 ml",
+      "packSize": 6,
+      "material": "PET",
+      "capType": "",
+      "colours": [
+        "Pink",
+        "Blue",
+        "Green",
+        "Grey"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "blaster-1.jpg",
+        "blaster-2.jpg",
+        "blaster-3.jpg"
+      ],
+      "isFeatured": true,
+      "source": "BLASTER 01.jpg"
+    },
+    {
+      "name": "Bingo 500",
+      "slug": "bingo-500",
+      "code": "P-02",
+      "category": "bottles",
+      "capacity": "500 ml",
+      "packSize": 2,
+      "material": "PET",
+      "capType": "Rib cap",
+      "colours": [
+        "Pink",
+        "Grey",
+        "Green",
+        "Blue"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "bingo-500-1.jpg",
+        "bingo-500-2.jpg",
+        "bingo-500-3.jpg",
+        "bingo-500-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "2 BINGO.jpg"
+    },
+    {
+      "name": "Wild 500",
+      "slug": "wild-500",
+      "code": "P-03",
+      "category": "bottles",
+      "capacity": "500 ml",
+      "packSize": 2,
+      "material": "PET",
+      "capType": "",
+      "colours": [
+        "Green",
+        "Pink",
+        "Blue"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "wild-500-1.jpg",
+        "wild-500-2.jpg",
+        "wild-500-3.jpg"
+      ],
+      "isFeatured": false,
+      "source": "WILD 03.jpg"
+    },
+    {
+      "name": "Neo 500",
+      "slug": "neo-500",
+      "code": "P-05",
+      "category": "bottles",
+      "capacity": "500 ml",
+      "packSize": 2,
+      "material": "PET",
+      "capType": "Army & flip cap",
+      "colours": [
+        "Grey",
+        "Pink",
+        "Green",
+        "Blue"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "neo-500-1.jpg",
+        "neo-500-2.jpg",
+        "neo-500-3.jpg",
+        "neo-500-4.jpg"
+      ],
+      "isFeatured": true,
+      "source": "5 neo.jpg"
+    },
+    {
+      "name": "Hercules Mini",
+      "slug": "hercules-mini",
+      "code": "P-06",
+      "category": "bottles",
+      "capacity": "500 ml",
+      "packSize": 2,
+      "material": "PET",
+      "capType": "PC cap",
+      "colours": [
+        "Grey",
+        "Pink",
+        "Green",
+        "Blue"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "hercules-mini-1.jpg",
+        "hercules-mini-2.jpg",
+        "hercules-mini-3.jpg",
+        "hercules-mini-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "6 HERCULES MINI pc , flip.jpg"
+    },
+    {
+      "name": "King 750 (Set of 3)",
+      "slug": "king-750-set-of-3",
+      "code": "P-07",
+      "category": "bottles",
+      "capacity": "750 ml",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "",
+      "colours": [
+        "Blue",
+        "Grey",
+        "Pink",
+        "Green"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "king-750-set-of-3-1.jpg",
+        "king-750-set-of-3-2.jpg",
+        "king-750-set-of-3-3.jpg"
+      ],
+      "isFeatured": false,
+      "source": "KING 07.jpg"
+    },
+    {
+      "name": "King 750 (Set of 2)",
+      "slug": "king-750-set-of-2",
+      "code": "P-08",
+      "category": "bottles",
+      "capacity": "750 ml",
+      "packSize": 2,
+      "material": "PET",
+      "capType": "",
+      "colours": [
+        "Blue",
+        "Grey",
+        "Pink",
+        "Green"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "king-750-set-of-2-1.jpg",
+        "king-750-set-of-2-2.jpg",
+        "king-750-set-of-2-3.jpg"
+      ],
+      "isFeatured": false,
+      "source": "KING 08.jpg"
+    },
+    {
+      "name": "Royal (Set of 2)",
+      "slug": "royal-set-of-2",
+      "code": "P-051",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 2,
+      "material": "PET",
+      "capType": "Leak proof cap",
+      "colours": [
+        "Grey",
+        "Green",
+        "Pink",
+        "Blue"
+      ],
+      "features": [
+        "Leak proof cap",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "royal-set-of-2-1.jpg",
+        "royal-set-of-2-2.jpg",
+        "royal-set-of-2-3.jpg",
+        "royal-set-of-2-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "51 ROYAL 2 PCS.jpg"
+    },
+    {
+      "name": "Kohinoor Diamond (Set of 2)",
+      "slug": "kohinoor-diamond-set-of-2",
+      "code": "P-52",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 2,
+      "material": "PET",
+      "capType": "Unbreakable diamond cap",
+      "colours": [
+        "Green",
+        "Pink",
+        "Blue",
+        "Grey"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "kohinoor-diamond-set-of-2-1.jpg",
+        "kohinoor-diamond-set-of-2-2.jpg",
+        "kohinoor-diamond-set-of-2-3.jpg",
+        "kohinoor-diamond-set-of-2-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "52 KOHINOOR DIAMOND 2pcs.jpg"
+    },
+    {
+      "name": "Bingo 1000",
+      "slug": "bingo-1000",
+      "code": "P-101",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Rib cap",
+      "colours": [
+        "Pink",
+        "Grey",
+        "Blue",
+        "Green"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "bingo-1000-1.jpg",
+        "bingo-1000-2.jpg",
+        "bingo-1000-3.jpg",
+        "bingo-1000-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "101 BINGO 1000.jpg"
+    },
+    {
+      "name": "Reebook",
+      "slug": "reebook",
+      "code": "P-102",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Unbreakable PC cap",
+      "colours": [
+        "Green",
+        "Red",
+        "Grey",
+        "Blue"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "reebook-1.jpg",
+        "reebook-2.jpg",
+        "reebook-3.jpg",
+        "reebook-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "102 REEBOOK.jpg"
+    },
+    {
+      "name": "Hunter Finger",
+      "slug": "hunter-finger",
+      "code": "P-103",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Finger cap",
+      "colours": [
+        "Green",
+        "Grey",
+        "Blue",
+        "Pink"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "hunter-finger-1.jpg",
+        "hunter-finger-2.jpg",
+        "hunter-finger-3.jpg",
+        "hunter-finger-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "103 HUNTER FINGER.jpg"
+    },
+    {
+      "name": "Nice (Set of 3)",
+      "slug": "nice-set-of-3",
+      "code": "P-104",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Crown cap",
+      "colours": [
+        "Pink",
+        "Green",
+        "Grey",
+        "Blue"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "nice-set-of-3-1.jpg",
+        "nice-set-of-3-2.jpg",
+        "nice-set-of-3-3.jpg",
+        "nice-set-of-3-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "104 NICE CROWN.jpg"
+    },
+    {
+      "name": "Champion 500",
+      "slug": "champion-500",
+      "code": "P-104",
+      "category": "bottles",
+      "capacity": "500 ml",
+      "packSize": 2,
+      "material": "PET",
+      "capType": "",
+      "colours": [
+        "Blue",
+        "Pink",
+        "Grey",
+        "Green"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "champion-500-1.jpg",
+        "champion-500-2.jpg",
+        "champion-500-3.jpg"
+      ],
+      "isFeatured": false,
+      "source": "CHAMPION 104.jpg"
+    },
+    {
+      "name": "Champion",
+      "slug": "champion",
+      "code": "P-105",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "",
+      "colours": [
+        "Green",
+        "Pink"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "champion-1.jpg",
+        "champion-2.jpg",
+        "champion-3.jpg"
+      ],
+      "isFeatured": true,
+      "source": "105 champion.jpg"
+    },
+    {
+      "name": "Strawberry",
+      "slug": "strawberry",
+      "code": "P-106",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "",
+      "colours": [
+        "Grey",
+        "Green"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "strawberry-1.jpg",
+        "strawberry-2.jpg",
+        "strawberry-3.jpg"
+      ],
+      "isFeatured": false,
+      "source": "106 strawberry.jpg"
+    },
+    {
+      "name": "King 1000",
+      "slug": "king-1000",
+      "code": "P-107",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "",
+      "colours": [
+        "Pink",
+        "Green",
+        "Blue",
+        "Grey"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "king-1000-1.jpg",
+        "king-1000-2.jpg",
+        "king-1000-3.jpg"
+      ],
+      "isFeatured": true,
+      "source": "107 KING.jpg"
+    },
+    {
+      "name": "Hunter Diamond",
+      "slug": "hunter-diamond",
+      "code": "P-108",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Unbreakable diamond cap",
+      "colours": [
+        "Pink",
+        "Blue",
+        "Green",
+        "Grey"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "hunter-diamond-1.jpg",
+        "hunter-diamond-2.jpg",
+        "hunter-diamond-3.jpg",
+        "hunter-diamond-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "108 HUNTER DIAMOND CAP.jpg"
+    },
+    {
+      "name": "Seon PC",
+      "slug": "seon-pc",
+      "code": "P-121",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "PC cap",
+      "colours": [
+        "Green",
+        "Blue",
+        "Pink",
+        "Grey"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "seon-pc-1.jpg",
+        "seon-pc-2.jpg",
+        "seon-pc-3.jpg",
+        "seon-pc-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "121 SEON PC CAP.jpg"
+    },
+    {
+      "name": "Stereo PC",
+      "slug": "stereo-pc",
+      "code": "P-122",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "PC cap",
+      "colours": [
+        "Pink",
+        "Blue",
+        "Grey",
+        "Green"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "stereo-pc-1.jpg",
+        "stereo-pc-2.jpg",
+        "stereo-pc-3.jpg",
+        "stereo-pc-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "122 STEREO pc.jpg"
+    },
+    {
+      "name": "Oscar PC",
+      "slug": "oscar-pc",
+      "code": "P-123",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "PC cap",
+      "colours": [
+        "Blue",
+        "Pink",
+        "Grey",
+        "Green"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "oscar-pc-1.jpg",
+        "oscar-pc-2.jpg",
+        "oscar-pc-3.jpg",
+        "oscar-pc-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "123 OSCAR pc.jpg"
+    },
+    {
+      "name": "Neo Flip",
+      "slug": "neo-flip",
+      "code": "P-124",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Flip cap",
+      "colours": [
+        "Grey",
+        "Blue",
+        "Pink",
+        "Green"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "neo-flip-1.jpg",
+        "neo-flip-2.jpg",
+        "neo-flip-3.jpg",
+        "neo-flip-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "124 neo flip.jpg"
+    },
+    {
+      "name": "Hardcore Flip",
+      "slug": "hardcore-flip",
+      "code": "P-125",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Flip cap",
+      "colours": [
+        "Grey",
+        "Pink",
+        "Blue",
+        "Green"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "hardcore-flip-1.jpg",
+        "hardcore-flip-2.jpg",
+        "hardcore-flip-3.jpg",
+        "hardcore-flip-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "125 hardcore flip.jpg"
+    },
+    {
+      "name": "Neo Army",
+      "slug": "neo-army",
+      "code": "P-126",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Army cap",
+      "colours": [
+        "Grey",
+        "Blue",
+        "Pink",
+        "Green"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "neo-army-1.jpg",
+        "neo-army-2.jpg",
+        "neo-army-3.jpg",
+        "neo-army-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "126 neo army cap.jpg"
+    },
+    {
+      "name": "Hardcore Army",
+      "slug": "hardcore-army",
+      "code": "P-127",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Army cap",
+      "colours": [
+        "Pink",
+        "Grey",
+        "Green",
+        "Blue"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "hardcore-army-1.jpg",
+        "hardcore-army-2.jpg",
+        "hardcore-army-3.jpg",
+        "hardcore-army-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "127 HARDCORE ARMY CAP.jpg"
+    },
+    {
+      "name": "Daddy Hercules",
+      "slug": "daddy-hercules",
+      "code": "P-128",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Handle cap",
+      "colours": [
+        "Green",
+        "Pink",
+        "Blue",
+        "Grey"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "daddy-hercules-1.jpg",
+        "daddy-hercules-2.jpg",
+        "daddy-hercules-3.jpg",
+        "daddy-hercules-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "128 DADDY HERCULES.jpg"
+    },
+    {
+      "name": "Bubble",
+      "slug": "bubble",
+      "code": "P-129",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Handle cap",
+      "colours": [
+        "Blue",
+        "Green",
+        "Pink",
+        "Grey"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "bubble-1.jpg",
+        "bubble-2.jpg",
+        "bubble-3.jpg",
+        "bubble-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "129 bubble.jpg"
+    },
+    {
+      "name": "Picasso",
+      "slug": "picasso",
+      "code": "P-130",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Smart handle cap",
+      "colours": [
+        "Pink",
+        "Grey",
+        "Green",
+        "Blue"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "picasso-1.jpg",
+        "picasso-2.jpg",
+        "picasso-3.jpg",
+        "picasso-4.jpg"
+      ],
+      "isFeatured": true,
+      "source": "130 PICASSO.jpg"
+    },
+    {
+      "name": "Prime",
+      "slug": "prime",
+      "code": "P-131",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Unbreakable diamond cap",
+      "colours": [
+        "Blue",
+        "Green",
+        "Pink",
+        "Grey"
+      ],
+      "features": [
+        "Air tight seal",
+        "Unbreakable",
+        "Refrigerator safe",
+        "Easy to open",
+        "Leak proof",
+        "BPA free",
+        "100% food grade"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "prime-1.jpg",
+        "prime-2.jpg",
+        "prime-3.jpg",
+        "prime-4.jpg"
+      ],
+      "isFeatured": true,
+      "source": "131 PRIME DIAMOND.jpg; phoenix p 2s f bttl copy.jpg"
+    },
+    {
+      "name": "Seon Steel",
+      "slug": "seon-steel",
+      "code": "P-132",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Steel cap",
+      "colours": [
+        "Green",
+        "Blue",
+        "Pink",
+        "Grey"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "seon-steel-1.jpg",
+        "seon-steel-2.jpg",
+        "seon-steel-3.jpg",
+        "seon-steel-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "132 SEON STEEL CAP.jpg"
+    },
+    {
+      "name": "Stereo Steel",
+      "slug": "stereo-steel",
+      "code": "P-133",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Steel cap",
+      "colours": [
+        "Pink",
+        "Blue",
+        "Green",
+        "Grey"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "stereo-steel-1.jpg",
+        "stereo-steel-2.jpg",
+        "stereo-steel-3.jpg",
+        "stereo-steel-4.jpg"
+      ],
+      "isFeatured": true,
+      "source": "133 STEREO STEEL.jpg"
+    },
+    {
+      "name": "Oscar Steel",
+      "slug": "oscar-steel",
+      "code": "P-134",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Steel cap",
+      "colours": [
+        "Pink",
+        "Grey",
+        "Blue",
+        "Green"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "oscar-steel-1.jpg",
+        "oscar-steel-2.jpg",
+        "oscar-steel-3.jpg",
+        "oscar-steel-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "134 OSCAR STEEL.jpg"
+    },
+    {
+      "name": "Royal (Set of 3)",
+      "slug": "royal-set-of-3",
+      "code": "P-135",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Leak proof cap",
+      "colours": [
+        "Grey",
+        "Green",
+        "Pink",
+        "Blue"
+      ],
+      "features": [
+        "Leak proof cap",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "royal-set-of-3-1.jpg",
+        "royal-set-of-3-2.jpg",
+        "royal-set-of-3-3.jpg",
+        "royal-set-of-3-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "135 ROYAL 3 PCS.jpg"
+    },
+    {
+      "name": "Kohinoor Diamond (Set of 3)",
+      "slug": "kohinoor-diamond-set-of-3",
+      "code": "P-136",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Unbreakable diamond cap",
+      "colours": [
+        "Green",
+        "Pink",
+        "Blue",
+        "Grey"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "kohinoor-diamond-set-of-3-1.jpg",
+        "kohinoor-diamond-set-of-3-2.jpg",
+        "kohinoor-diamond-set-of-3-3.jpg",
+        "kohinoor-diamond-set-of-3-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "136 KOHINOOR DIAMOND CAP.jpg"
+    },
+    {
+      "name": "Hulk",
+      "slug": "hulk",
+      "code": "P-137",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "",
+      "colours": [
+        "Pink",
+        "Grey",
+        "Blue",
+        "Green"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "hulk-1.jpg",
+        "hulk-2.jpg",
+        "hulk-3.jpg"
+      ],
+      "isFeatured": true,
+      "source": "137 hulk.jpg"
+    },
+    {
+      "name": "Rapido",
+      "slug": "rapido",
+      "code": "P-201",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 6,
+      "material": "",
+      "capType": "Rib cap",
+      "colours": [
+        "Green",
+        "Purple",
+        "Pink",
+        "Grey",
+        "Red",
+        "Blue"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "rapido-1.jpg",
+        "rapido-2.jpg",
+        "rapido-3.jpg",
+        "rapido-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "201 RAPIDO 6PCS.jpg"
+    },
+    {
+      "name": "Nice (Set of 6)",
+      "slug": "nice-set-of-6",
+      "code": "P-203",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 6,
+      "material": "",
+      "capType": "Crown cap",
+      "colours": [
+        "Pink",
+        "Green",
+        "Grey",
+        "Blue"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "nice-set-of-6-1.jpg",
+        "nice-set-of-6-2.jpg",
+        "nice-set-of-6-3.jpg",
+        "nice-set-of-6-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "203 NICE CROWN.jpg"
+    },
+    {
+      "name": "Army 500",
+      "slug": "army-500",
+      "code": "",
+      "category": "bottles",
+      "capacity": "500 ml",
+      "packSize": 2,
+      "material": "PET",
+      "capType": "Army & flip cap",
+      "colours": [
+        "Blue",
+        "Pink",
+        "Grey",
+        "Green"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "army-500-1.jpg",
+        "army-500-2.jpg",
+        "army-500-3.jpg",
+        "army-500-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "ARMY 500 2PCS.jpg"
+    },
+    {
+      "name": "Kohinoor Flip (Set of 2)",
+      "slug": "kohinoor-flip-set-of-2",
+      "code": "",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 2,
+      "material": "PET",
+      "capType": "Flip cap",
+      "colours": [
+        "Green",
+        "Pink",
+        "Blue",
+        "Grey"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "kohinoor-flip-set-of-2-1.jpg",
+        "kohinoor-flip-set-of-2-2.jpg",
+        "kohinoor-flip-set-of-2-3.jpg",
+        "kohinoor-flip-set-of-2-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "KOHINOOR FLIP 2pcs.jpg"
+    },
+    {
+      "name": "Kohinoor Flip (Set of 3)",
+      "slug": "kohinoor-flip-set-of-3",
+      "code": "",
+      "category": "bottles",
+      "capacity": "1 L",
+      "packSize": 3,
+      "material": "PET",
+      "capType": "Flip cap",
+      "colours": [
+        "Green",
+        "Pink",
+        "Blue",
+        "Grey"
+      ],
+      "features": [
+        "Premium quality bottle",
+        "Durable"
+      ],
+      "specifications": [],
+      "description": "",
+      "images": [
+        "kohinoor-flip-set-of-3-1.jpg",
+        "kohinoor-flip-set-of-3-2.jpg",
+        "kohinoor-flip-set-of-3-3.jpg",
+        "kohinoor-flip-set-of-3-4.jpg"
+      ],
+      "isFeatured": false,
+      "source": "KOHINOOR FLIP CAP.jpg"
+    },
+    {
+      "name": "Platinum Jar Series",
+      "slug": "platinum-jar-series",
+      "code": "",
+      "category": "jars",
+      "capacity": "",
+      "packSize": null,
+      "material": "",
+      "capType": "Steel lid",
+      "colours": [],
+      "features": [
+        "Heavy quality jar",
+        "Special steel lid with smooth edges",
+        "Made of virgin plastic",
+        "Stackable",
+        "Food grade material",
+        "Specially designed airtight lid",
+        "Keeps food fresh, longer",
+        "BPA free",
+        "Wash before use",
+        "Do not use abrasive scrubbers or harsh cleaning agents"
+      ],
+      "specifications": [
+        {
+          "label": "Available models",
+          "value": "P-150, P-250, P-500, P-750, P-1200, P-1800, P-2400"
+        }
+      ],
+      "description": "",
+      "images": [
+        "platinum-jar-series-1.jpg",
+        "platinum-jar-series-2.jpg",
+        "platinum-jar-series-3.jpg"
+      ],
+      "isFeatured": true,
+      "source": "phoenix jar copys.jpg; phoenix jar copy.jpg"
+    },
+    {
+      "name": "Sadabahar Premium Printed Jars",
+      "slug": "sadabahar-premium-printed-jars",
+      "code": "",
+      "category": "jars",
+      "capacity": "",
+      "packSize": null,
+      "material": "",
+      "capType": "",
+      "colours": [
+        "Blue",
+        "Pink"
+      ],
+      "features": [
+        "Food grade material",
+        "Specially designed airtight lid",
+        "Keeps food fresh, longer",
+        "BPA free",
+        "Wash before use",
+        "Do not use abrasive scrubbers or harsh cleaning agents"
+      ],
+      "specifications": [
+        {
+          "label": "Available models",
+          "value": "S-150, S-250, S-500, S-750, S-1200, S-1800, S-2400"
+        }
+      ],
+      "description": "",
+      "images": [
+        {
+          "drive": "1sZmoFS-9RQi58NDjFBpogLQOQz-DzKkN"
+        }
+      ],
+      "isFeatured": false,
+      "source": "phoenix jar printed f.jpg"
+    },
+    {
+      "name": "Punch 250",
+      "slug": "punch-250",
+      "code": "",
+      "category": "containers",
+      "capacity": "",
+      "packSize": null,
+      "material": "",
+      "capType": "",
+      "colours": [
+        "Pink",
+        "Green",
+        "Blue"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "A simple, timeless design that will fit in anywhere and everywhere.",
+      "images": [
+        {
+          "drive": "1qsGtbMMUer4XI34NBkeSj7t-ZUcp8vKN"
+        }
+      ],
+      "isFeatured": false,
+      "source": "Liquid Dispenser - Copy copy 250.jpg"
+    },
+    {
+      "name": "Punch 400",
+      "slug": "punch-400",
+      "code": "",
+      "category": "containers",
+      "capacity": "",
+      "packSize": null,
+      "material": "",
+      "capType": "",
+      "colours": [
+        "Pink",
+        "Green",
+        "Blue"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "A simple, timeless design that will fit in anywhere and everywhere.",
+      "images": [
+        {
+          "drive": "1pUVAVyyt-ckuqrhZW2zD1Y2zK_G9AcA0"
+        }
+      ],
+      "isFeatured": false,
+      "source": "Liquid Dispenser - Copy copy.jpg"
+    },
+    {
+      "name": "Punch 500",
+      "slug": "punch-500",
+      "code": "",
+      "category": "containers",
+      "capacity": "",
+      "packSize": null,
+      "material": "",
+      "capType": "",
+      "colours": [
+        "Pink",
+        "Green",
+        "Blue"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "A simple, timeless design that will fit in anywhere and everywhere.",
+      "images": [
+        {
+          "drive": "190NshJ6n_HO5wUvyAYqp6n0YY__ICAW3"
+        }
+      ],
+      "isFeatured": false,
+      "source": "Punch750 - Copy copy.jpg"
+    },
+    {
+      "name": "Punch 750",
+      "slug": "punch-750",
+      "code": "",
+      "category": "containers",
+      "capacity": "",
+      "packSize": null,
+      "material": "",
+      "capType": "",
+      "colours": [
+        "Pink",
+        "Green",
+        "Blue"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "A simple, timeless design that will fit in anywhere and everywhere.",
+      "images": [
+        {
+          "drive": "1iVTT_oyu2bjb2TUsoKnwHAiNODOXdYHy"
+        }
+      ],
+      "isFeatured": false,
+      "source": "Punch 500 copy.jpg"
+    },
+    {
+      "name": "Marigold Liquid Dispenser",
+      "slug": "marigold-liquid-dispenser",
+      "code": "",
+      "category": "containers",
+      "capacity": "1140 ml",
+      "packSize": null,
+      "material": "",
+      "capType": "",
+      "colours": [
+        "Red",
+        "Yellow",
+        "Blue"
+      ],
+      "features": [],
+      "specifications": [],
+      "description": "A simple, timeless design that will fit in anywhere and everywhere. Suitable for water, oil, soya sauce, vinegar and more.",
+      "images": [
+        {
+          "drive": "1bRXCZ7UeTVe9tX_xD6_dQpxSW-vuz9Ki"
+        }
+      ],
+      "isFeatured": false,
+      "source": "Liquid Dispenser copy.jpg"
+    },
+    {
+      "name": "Twist Organizer",
+      "slug": "twist-organizer",
+      "code": "",
+      "category": "household",
+      "capacity": "",
+      "packSize": null,
+      "material": "PP plastic",
+      "capType": "",
+      "colours": [
+        "Peach",
+        "Teal",
+        "Green"
+      ],
+      "features": [
+        "Rattan design"
+      ],
+      "specifications": [],
+      "description": "Holds cosmetics, cutlery, stationery, toothbrushes and bathroom accessories. Suited to homes, offices and beauty parlours.",
+      "images": [
+        {
+          "drive": "1GwF64Rb7FV0ky5tUIEsuvOJwRJmaXKZB"
+        }
+      ],
+      "isFeatured": false,
+      "source": "phoenix p 2s a.jpg"
+    },
+    {
+      "name": "Waste Paper Bin",
+      "slug": "waste-paper-bin",
+      "code": "",
+      "category": "household",
+      "capacity": "",
+      "packSize": null,
+      "material": "Plastic",
+      "capType": "",
+      "colours": [
+        "Red",
+        "Yellow",
+        "Blue",
+        "Pink",
+        "Orange",
+        "Green"
+      ],
+      "features": [
+        "Robust and lightweight",
+        "Rust-proof"
+      ],
+      "specifications": [
+        {
+          "label": "Height",
+          "value": "12 inches"
+        },
+        {
+          "label": "Bundle",
+          "value": "96 pcs"
+        }
+      ],
+      "description": "",
+      "images": [
+        "waste-paper-bin-1.jpg"
+      ],
+      "isFeatured": false,
+      "source": "Ph waste paper bin copy.jpg"
+    }
+  ]
+}

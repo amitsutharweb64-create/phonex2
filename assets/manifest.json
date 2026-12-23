@@ -1,0 +1,856 @@
+{
+  "files": 162,
+  "unique": 162,
+  "unmatched": [],
+  "manifest": [
+    {
+      "original": "BLASTER 01.jpg",
+      "product": "Blaster",
+      "category": "bottles",
+      "code": "P-01",
+      "images": [
+        "backend/assets/products/blaster-1.jpg",
+        "backend/assets/products/blaster-2.jpg",
+        "backend/assets/products/blaster-3.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "capType",
+        "description"
+      ]
+    },
+    {
+      "original": "2 BINGO.jpg",
+      "product": "Bingo 500",
+      "category": "bottles",
+      "code": "P-02",
+      "images": [
+        "backend/assets/products/bingo-500-1.jpg",
+        "backend/assets/products/bingo-500-2.jpg",
+        "backend/assets/products/bingo-500-3.jpg",
+        "backend/assets/products/bingo-500-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "WILD 03.jpg",
+      "product": "Wild 500",
+      "category": "bottles",
+      "code": "P-03",
+      "images": [
+        "backend/assets/products/wild-500-1.jpg",
+        "backend/assets/products/wild-500-2.jpg",
+        "backend/assets/products/wild-500-3.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "capType",
+        "description"
+      ]
+    },
+    {
+      "original": "5 neo.jpg",
+      "product": "Neo 500",
+      "category": "bottles",
+      "code": "P-05",
+      "images": [
+        "backend/assets/products/neo-500-1.jpg",
+        "backend/assets/products/neo-500-2.jpg",
+        "backend/assets/products/neo-500-3.jpg",
+        "backend/assets/products/neo-500-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "6 HERCULES MINI pc , flip.jpg",
+      "product": "Hercules Mini",
+      "category": "bottles",
+      "code": "P-06",
+      "images": [
+        "backend/assets/products/hercules-mini-1.jpg",
+        "backend/assets/products/hercules-mini-2.jpg",
+        "backend/assets/products/hercules-mini-3.jpg",
+        "backend/assets/products/hercules-mini-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "KING 07.jpg",
+      "product": "King 750 (Set of 3)",
+      "category": "bottles",
+      "code": "P-07",
+      "images": [
+        "backend/assets/products/king-750-set-of-3-1.jpg",
+        "backend/assets/products/king-750-set-of-3-2.jpg",
+        "backend/assets/products/king-750-set-of-3-3.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "capType",
+        "description"
+      ]
+    },
+    {
+      "original": "KING 08.jpg",
+      "product": "King 750 (Set of 2)",
+      "category": "bottles",
+      "code": "P-08",
+      "images": [
+        "backend/assets/products/king-750-set-of-2-1.jpg",
+        "backend/assets/products/king-750-set-of-2-2.jpg",
+        "backend/assets/products/king-750-set-of-2-3.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "capType",
+        "description"
+      ]
+    },
+    {
+      "original": "51 ROYAL 2 PCS.jpg",
+      "product": "Royal (Set of 2)",
+      "category": "bottles",
+      "code": "P-051",
+      "images": [
+        "backend/assets/products/royal-set-of-2-1.jpg",
+        "backend/assets/products/royal-set-of-2-2.jpg",
+        "backend/assets/products/royal-set-of-2-3.jpg",
+        "backend/assets/products/royal-set-of-2-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "52 KOHINOOR DIAMOND 2pcs.jpg",
+      "product": "Kohinoor Diamond (Set of 2)",
+      "category": "bottles",
+      "code": "P-52",
+      "images": [
+        "backend/assets/products/kohinoor-diamond-set-of-2-1.jpg",
+        "backend/assets/products/kohinoor-diamond-set-of-2-2.jpg",
+        "backend/assets/products/kohinoor-diamond-set-of-2-3.jpg",
+        "backend/assets/products/kohinoor-diamond-set-of-2-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "101 BINGO 1000.jpg",
+      "product": "Bingo 1000",
+      "category": "bottles",
+      "code": "P-101",
+      "images": [
+        "backend/assets/products/bingo-1000-1.jpg",
+        "backend/assets/products/bingo-1000-2.jpg",
+        "backend/assets/products/bingo-1000-3.jpg",
+        "backend/assets/products/bingo-1000-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "102 REEBOOK.jpg",
+      "product": "Reebook",
+      "category": "bottles",
+      "code": "P-102",
+      "images": [
+        "backend/assets/products/reebook-1.jpg",
+        "backend/assets/products/reebook-2.jpg",
+        "backend/assets/products/reebook-3.jpg",
+        "backend/assets/products/reebook-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "103 HUNTER FINGER.jpg",
+      "product": "Hunter Finger",
+      "category": "bottles",
+      "code": "P-103",
+      "images": [
+        "backend/assets/products/hunter-finger-1.jpg",
+        "backend/assets/products/hunter-finger-2.jpg",
+        "backend/assets/products/hunter-finger-3.jpg",
+        "backend/assets/products/hunter-finger-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "104 NICE CROWN.jpg",
+      "product": "Nice (Set of 3)",
+      "category": "bottles",
+      "code": "P-104",
+      "images": [
+        "backend/assets/products/nice-set-of-3-1.jpg",
+        "backend/assets/products/nice-set-of-3-2.jpg",
+        "backend/assets/products/nice-set-of-3-3.jpg",
+        "backend/assets/products/nice-set-of-3-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "CHAMPION 104.jpg",
+      "product": "Champion 500",
+      "category": "bottles",
+      "code": "P-104",
+      "images": [
+        "backend/assets/products/champion-500-1.jpg",
+        "backend/assets/products/champion-500-2.jpg",
+        "backend/assets/products/champion-500-3.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "capType",
+        "description"
+      ]
+    },
+    {
+      "original": "105 champion.jpg",
+      "product": "Champion",
+      "category": "bottles",
+      "code": "P-105",
+      "images": [
+        "backend/assets/products/champion-1.jpg",
+        "backend/assets/products/champion-2.jpg",
+        "backend/assets/products/champion-3.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "capType",
+        "description"
+      ]
+    },
+    {
+      "original": "106 strawberry.jpg",
+      "product": "Strawberry",
+      "category": "bottles",
+      "code": "P-106",
+      "images": [
+        "backend/assets/products/strawberry-1.jpg",
+        "backend/assets/products/strawberry-2.jpg",
+        "backend/assets/products/strawberry-3.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "capType",
+        "description"
+      ]
+    },
+    {
+      "original": "107 KING.jpg",
+      "product": "King 1000",
+      "category": "bottles",
+      "code": "P-107",
+      "images": [
+        "backend/assets/products/king-1000-1.jpg",
+        "backend/assets/products/king-1000-2.jpg",
+        "backend/assets/products/king-1000-3.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "capType",
+        "description"
+      ]
+    },
+    {
+      "original": "108 HUNTER DIAMOND CAP.jpg",
+      "product": "Hunter Diamond",
+      "category": "bottles",
+      "code": "P-108",
+      "images": [
+        "backend/assets/products/hunter-diamond-1.jpg",
+        "backend/assets/products/hunter-diamond-2.jpg",
+        "backend/assets/products/hunter-diamond-3.jpg",
+        "backend/assets/products/hunter-diamond-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "121 SEON PC CAP.jpg",
+      "product": "Seon PC",
+      "category": "bottles",
+      "code": "P-121",
+      "images": [
+        "backend/assets/products/seon-pc-1.jpg",
+        "backend/assets/products/seon-pc-2.jpg",
+        "backend/assets/products/seon-pc-3.jpg",
+        "backend/assets/products/seon-pc-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "122 STEREO pc.jpg",
+      "product": "Stereo PC",
+      "category": "bottles",
+      "code": "P-122",
+      "images": [
+        "backend/assets/products/stereo-pc-1.jpg",
+        "backend/assets/products/stereo-pc-2.jpg",
+        "backend/assets/products/stereo-pc-3.jpg",
+        "backend/assets/products/stereo-pc-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "123 OSCAR pc.jpg",
+      "product": "Oscar PC",
+      "category": "bottles",
+      "code": "P-123",
+      "images": [
+        "backend/assets/products/oscar-pc-1.jpg",
+        "backend/assets/products/oscar-pc-2.jpg",
+        "backend/assets/products/oscar-pc-3.jpg",
+        "backend/assets/products/oscar-pc-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "124 neo flip.jpg",
+      "product": "Neo Flip",
+      "category": "bottles",
+      "code": "P-124",
+      "images": [
+        "backend/assets/products/neo-flip-1.jpg",
+        "backend/assets/products/neo-flip-2.jpg",
+        "backend/assets/products/neo-flip-3.jpg",
+        "backend/assets/products/neo-flip-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "125 hardcore flip.jpg",
+      "product": "Hardcore Flip",
+      "category": "bottles",
+      "code": "P-125",
+      "images": [
+        "backend/assets/products/hardcore-flip-1.jpg",
+        "backend/assets/products/hardcore-flip-2.jpg",
+        "backend/assets/products/hardcore-flip-3.jpg",
+        "backend/assets/products/hardcore-flip-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "126 neo army cap.jpg",
+      "product": "Neo Army",
+      "category": "bottles",
+      "code": "P-126",
+      "images": [
+        "backend/assets/products/neo-army-1.jpg",
+        "backend/assets/products/neo-army-2.jpg",
+        "backend/assets/products/neo-army-3.jpg",
+        "backend/assets/products/neo-army-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "127 HARDCORE ARMY CAP.jpg",
+      "product": "Hardcore Army",
+      "category": "bottles",
+      "code": "P-127",
+      "images": [
+        "backend/assets/products/hardcore-army-1.jpg",
+        "backend/assets/products/hardcore-army-2.jpg",
+        "backend/assets/products/hardcore-army-3.jpg",
+        "backend/assets/products/hardcore-army-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "128 DADDY HERCULES.jpg",
+      "product": "Daddy Hercules",
+      "category": "bottles",
+      "code": "P-128",
+      "images": [
+        "backend/assets/products/daddy-hercules-1.jpg",
+        "backend/assets/products/daddy-hercules-2.jpg",
+        "backend/assets/products/daddy-hercules-3.jpg",
+        "backend/assets/products/daddy-hercules-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "129 bubble.jpg",
+      "product": "Bubble",
+      "category": "bottles",
+      "code": "P-129",
+      "images": [
+        "backend/assets/products/bubble-1.jpg",
+        "backend/assets/products/bubble-2.jpg",
+        "backend/assets/products/bubble-3.jpg",
+        "backend/assets/products/bubble-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "130 PICASSO.jpg",
+      "product": "Picasso",
+      "category": "bottles",
+      "code": "P-130",
+      "images": [
+        "backend/assets/products/picasso-1.jpg",
+        "backend/assets/products/picasso-2.jpg",
+        "backend/assets/products/picasso-3.jpg",
+        "backend/assets/products/picasso-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "131 PRIME DIAMOND.jpg; phoenix p 2s f bttl copy.jpg",
+      "product": "Prime",
+      "category": "bottles",
+      "code": "P-131",
+      "images": [
+        "backend/assets/products/prime-1.jpg",
+        "backend/assets/products/prime-2.jpg",
+        "backend/assets/products/prime-3.jpg",
+        "backend/assets/products/prime-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "132 SEON STEEL CAP.jpg",
+      "product": "Seon Steel",
+      "category": "bottles",
+      "code": "P-132",
+      "images": [
+        "backend/assets/products/seon-steel-1.jpg",
+        "backend/assets/products/seon-steel-2.jpg",
+        "backend/assets/products/seon-steel-3.jpg",
+        "backend/assets/products/seon-steel-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "133 STEREO STEEL.jpg",
+      "product": "Stereo Steel",
+      "category": "bottles",
+      "code": "P-133",
+      "images": [
+        "backend/assets/products/stereo-steel-1.jpg",
+        "backend/assets/products/stereo-steel-2.jpg",
+        "backend/assets/products/stereo-steel-3.jpg",
+        "backend/assets/products/stereo-steel-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "134 OSCAR STEEL.jpg",
+      "product": "Oscar Steel",
+      "category": "bottles",
+      "code": "P-134",
+      "images": [
+        "backend/assets/products/oscar-steel-1.jpg",
+        "backend/assets/products/oscar-steel-2.jpg",
+        "backend/assets/products/oscar-steel-3.jpg",
+        "backend/assets/products/oscar-steel-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "135 ROYAL 3 PCS.jpg",
+      "product": "Royal (Set of 3)",
+      "category": "bottles",
+      "code": "P-135",
+      "images": [
+        "backend/assets/products/royal-set-of-3-1.jpg",
+        "backend/assets/products/royal-set-of-3-2.jpg",
+        "backend/assets/products/royal-set-of-3-3.jpg",
+        "backend/assets/products/royal-set-of-3-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "136 KOHINOOR DIAMOND CAP.jpg",
+      "product": "Kohinoor Diamond (Set of 3)",
+      "category": "bottles",
+      "code": "P-136",
+      "images": [
+        "backend/assets/products/kohinoor-diamond-set-of-3-1.jpg",
+        "backend/assets/products/kohinoor-diamond-set-of-3-2.jpg",
+        "backend/assets/products/kohinoor-diamond-set-of-3-3.jpg",
+        "backend/assets/products/kohinoor-diamond-set-of-3-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "description"
+      ]
+    },
+    {
+      "original": "137 hulk.jpg",
+      "product": "Hulk",
+      "category": "bottles",
+      "code": "P-137",
+      "images": [
+        "backend/assets/products/hulk-1.jpg",
+        "backend/assets/products/hulk-2.jpg",
+        "backend/assets/products/hulk-3.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "capType",
+        "description"
+      ]
+    },
+    {
+      "original": "201 RAPIDO 6PCS.jpg",
+      "product": "Rapido",
+      "category": "bottles",
+      "code": "P-201",
+      "images": [
+        "backend/assets/products/rapido-1.jpg",
+        "backend/assets/products/rapido-2.jpg",
+        "backend/assets/products/rapido-3.jpg",
+        "backend/assets/products/rapido-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "material",
+        "description"
+      ]
+    },
+    {
+      "original": "203 NICE CROWN.jpg",
+      "product": "Nice (Set of 6)",
+      "category": "bottles",
+      "code": "P-203",
+      "images": [
+        "backend/assets/products/nice-set-of-6-1.jpg",
+        "backend/assets/products/nice-set-of-6-2.jpg",
+        "backend/assets/products/nice-set-of-6-3.jpg",
+        "backend/assets/products/nice-set-of-6-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "material",
+        "description"
+      ]
+    },
+    {
+      "original": "ARMY 500 2PCS.jpg",
+      "product": "Army 500",
+      "category": "bottles",
+      "code": "",
+      "images": [
+        "backend/assets/products/army-500-1.jpg",
+        "backend/assets/products/army-500-2.jpg",
+        "backend/assets/products/army-500-3.jpg",
+        "backend/assets/products/army-500-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "description"
+      ]
+    },
+    {
+      "original": "KOHINOOR FLIP 2pcs.jpg",
+      "product": "Kohinoor Flip (Set of 2)",
+      "category": "bottles",
+      "code": "",
+      "images": [
+        "backend/assets/products/kohinoor-flip-set-of-2-1.jpg",
+        "backend/assets/products/kohinoor-flip-set-of-2-2.jpg",
+        "backend/assets/products/kohinoor-flip-set-of-2-3.jpg",
+        "backend/assets/products/kohinoor-flip-set-of-2-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "description"
+      ]
+    },
+    {
+      "original": "KOHINOOR FLIP CAP.jpg",
+      "product": "Kohinoor Flip (Set of 3)",
+      "category": "bottles",
+      "code": "",
+      "images": [
+        "backend/assets/products/kohinoor-flip-set-of-3-1.jpg",
+        "backend/assets/products/kohinoor-flip-set-of-3-2.jpg",
+        "backend/assets/products/kohinoor-flip-set-of-3-3.jpg",
+        "backend/assets/products/kohinoor-flip-set-of-3-4.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "description"
+      ]
+    },
+    {
+      "original": "phoenix jar copys.jpg; phoenix jar copy.jpg",
+      "product": "Platinum Jar Series",
+      "category": "jars",
+      "code": "",
+      "images": [
+        "backend/assets/products/platinum-jar-series-1.jpg",
+        "backend/assets/products/platinum-jar-series-2.jpg",
+        "backend/assets/products/platinum-jar-series-3.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "capacity",
+        "packSize",
+        "colours",
+        "material",
+        "description"
+      ]
+    },
+    {
+      "original": "phoenix jar printed f.jpg",
+      "product": "Sadabahar Premium Printed Jars",
+      "category": "jars",
+      "code": "",
+      "images": [
+        "backend/assets/products/drive-1sZmoFS-9RQi58NDjFBpogLQOQz-DzKkN.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "capacity",
+        "packSize",
+        "capType",
+        "material",
+        "description"
+      ]
+    },
+    {
+      "original": "Liquid Dispenser - Copy copy 250.jpg",
+      "product": "Punch 250",
+      "category": "containers",
+      "code": "",
+      "images": [
+        "backend/assets/products/drive-1qsGtbMMUer4XI34NBkeSj7t-ZUcp8vKN.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "capacity",
+        "packSize",
+        "capType",
+        "material"
+      ]
+    },
+    {
+      "original": "Liquid Dispenser - Copy copy.jpg",
+      "product": "Punch 400",
+      "category": "containers",
+      "code": "",
+      "images": [
+        "backend/assets/products/drive-1pUVAVyyt-ckuqrhZW2zD1Y2zK_G9AcA0.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "capacity",
+        "packSize",
+        "capType",
+        "material"
+      ]
+    },
+    {
+      "original": "Punch750 - Copy copy.jpg",
+      "product": "Punch 500",
+      "category": "containers",
+      "code": "",
+      "images": [
+        "backend/assets/products/drive-190NshJ6n_HO5wUvyAYqp6n0YY__ICAW3.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "capacity",
+        "packSize",
+        "capType",
+        "material"
+      ]
+    },
+    {
+      "original": "Punch 500 copy.jpg",
+      "product": "Punch 750",
+      "category": "containers",
+      "code": "",
+      "images": [
+        "backend/assets/products/drive-1iVTT_oyu2bjb2TUsoKnwHAiNODOXdYHy.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "capacity",
+        "packSize",
+        "capType",
+        "material"
+      ]
+    },
+    {
+      "original": "Liquid Dispenser copy.jpg",
+      "product": "Marigold Liquid Dispenser",
+      "category": "containers",
+      "code": "",
+      "images": [
+        "backend/assets/products/drive-1bRXCZ7UeTVe9tX_xD6_dQpxSW-vuz9Ki.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "packSize",
+        "capType",
+        "material"
+      ]
+    },
+    {
+      "original": "phoenix p 2s a.jpg",
+      "product": "Twist Organizer",
+      "category": "household",
+      "code": "",
+      "images": [
+        "backend/assets/products/drive-1GwF64Rb7FV0ky5tUIEsuvOJwRJmaXKZB.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "capacity",
+        "packSize",
+        "capType"
+      ]
+    },
+    {
+      "original": "Ph waste paper bin copy.jpg",
+      "product": "Waste Paper Bin",
+      "category": "household",
+      "code": "",
+      "images": [
+        "backend/assets/products/waste-paper-bin-1.jpg"
+      ],
+      "status": "mapped for seed",
+      "missing": [],
+      "missingFields": [
+        "code",
+        "capacity",
+        "packSize",
+        "capType",
+        "description"
+      ]
+    }
+  ]
+}
